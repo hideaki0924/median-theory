@@ -1,0 +1,106 @@
+{
+  "schema": "NETKEIBA_LIVE_ODDS_V1",
+  "race_id": "202608050810",
+  "source": "sports_yahoo_co_jp",
+  "source_url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608050810",
+  "fetched_at": "2026-11-29T14:37:30+09:00",
+  "official_datetime": "2026-11-29 14:36:00",
+  "odds": [
+    {
+      "horse_number": 1,
+      "horse_name": "ゴールドダイアー",
+      "win_odds": 53.9,
+      "place_lower": 7.7,
+      "place_upper": 13.3
+    },
+    {
+      "horse_number": 2,
+      "horse_name": "ハリウッドブルース",
+      "win_odds": 30.4,
+      "place_lower": 4.0,
+      "place_upper": 6.7
+    },
+    {
+      "horse_number": 3,
+      "horse_name": "キングブルー",
+      "win_odds": 13.1,
+      "place_lower": 2.7,
+      "place_upper": 4.3
+    },
+    {
+      "horse_number": 4,
+      "horse_name": "マンオブザマッチ",
+      "win_odds": 53.2,
+      "place_lower": 6.6,
+      "place_upper": 11.4
+    },
+    {
+      "horse_number": 5,
+      "horse_name": "アークドール",
+      "win_odds": 45.5,
+      "place_lower": 6.5,
+      "place_upper": 11.1
+    },
+    {
+      "horse_number": 6,
+      "horse_name": "タガノエルー",
+      "win_odds": 2.4,
+      "place_lower": 1.1,
+      "place_upper": 1.5
+    },
+    {
+      "horse_number": 7,
+      "horse_name": "ゴッドエスパーダ",
+      "win_odds": 3.8,
+      "place_lower": 1.3,
+      "place_upper": 1.9
+    },
+    {
+      "horse_number": 8,
+      "horse_name": "スマートケープ",
+      "win_odds": 52.6,
+      "place_lower": 9.1,
+      "place_upper": 15.7
+    },
+    {
+      "horse_number": 9,
+      "horse_name": "ゲキザル",
+      "win_odds": 26.6,
+      "place_lower": 3.8,
+      "place_upper": 6.4
+    },
+    {
+      "horse_number": 10,
+      "horse_name": "ロードヴォイジャー",
+      "win_odds": 4.2,
+      "place_lower": 1.2,
+      "place_upper": 1.7
+    },
+    {
+      "horse_number": 11,
+      "horse_name": "ハギノコラソン",
+      "win_odds": 17.5,
+      "place_lower": 3.2,
+      "place_upper": 5.4
+    },
+    {
+      "horse_number": 12,
+      "horse_name": "メイショウソウタ",
+      "win_odds": 22.8,
+      "place_lower": 3.4,
+      "place_upper": 5.7
+    },
+    {
+      "horse_number": 13,
+      "horse_name": "メイショウオーロラ",
+      "win_odds": 55.3,
+      "place_lower": 6.6,
+      "place_upper": 11.4
+    }
+  ],
+  "horse_count": 13,
+  "status": "available",
+  "note": "SportsNavi intermediate odds (not JRA final). Source timestamp may be old.",
+  "date": "2026-11-29",
+  "race_start_at": "2026-11-29T14:40:00+09:00"
+}

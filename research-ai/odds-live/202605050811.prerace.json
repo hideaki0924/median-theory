@@ -1,0 +1,106 @@
+{
+  "schema": "NETKEIBA_LIVE_ODDS_V1",
+  "race_id": "202605050811",
+  "source": "sports_yahoo_co_jp",
+  "source_url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605050811",
+  "fetched_at": "2026-11-29T14:37:29+09:00",
+  "official_datetime": "2026-11-29 14:37:00",
+  "odds": [
+    {
+      "horse_number": 1,
+      "horse_name": "ローベルクランツ",
+      "win_odds": 8.2,
+      "place_lower": 2.1,
+      "place_upper": 3.2
+    },
+    {
+      "horse_number": 2,
+      "horse_name": "スパークリシャール",
+      "win_odds": 48.5,
+      "place_lower": 7.0,
+      "place_upper": 11.2
+    },
+    {
+      "horse_number": 3,
+      "horse_name": "スピンザブラッド",
+      "win_odds": 57.1,
+      "place_lower": 8.3,
+      "place_upper": 13.4
+    },
+    {
+      "horse_number": 4,
+      "horse_name": "カリーニョ",
+      "win_odds": 24.5,
+      "place_lower": 3.5,
+      "place_upper": 5.4
+    },
+    {
+      "horse_number": 5,
+      "horse_name": "オストラヴァ",
+      "win_odds": 9.8,
+      "place_lower": 2.2,
+      "place_upper": 3.3
+    },
+    {
+      "horse_number": 6,
+      "horse_name": "ゴーラッキー",
+      "win_odds": 2.2,
+      "place_lower": 1.2,
+      "place_upper": 1.5
+    },
+    {
+      "horse_number": 7,
+      "horse_name": "マイネルブリックス",
+      "win_odds": 122.1,
+      "place_lower": 13.5,
+      "place_upper": 21.7
+    },
+    {
+      "horse_number": 8,
+      "horse_name": "マイネルフーガ",
+      "win_odds": 29.3,
+      "place_lower": 3.8,
+      "place_upper": 5.9
+    },
+    {
+      "horse_number": 9,
+      "horse_name": "カニキュル",
+      "win_odds": 5.8,
+      "place_lower": 1.6,
+      "place_upper": 2.1
+    },
+    {
+      "horse_number": 10,
+      "horse_name": "ユキワリザクラ",
+      "win_odds": 13.1,
+      "place_lower": 2.9,
+      "place_upper": 4.5
+    },
+    {
+      "horse_number": 11,
+      "horse_name": "ログラール",
+      "win_odds": 20.4,
+      "place_lower": 4.1,
+      "place_upper": 6.5
+    },
+    {
+      "horse_number": 12,
+      "horse_name": "ピンキープロミス",
+      "win_odds": 90.4,
+      "place_lower": 10.0,
+      "place_upper": 16.0
+    },
+    {
+      "horse_number": 13,
+      "horse_name": "アスクコモンタレヴ",
+      "win_odds": 6.9,
+      "place_lower": 1.8,
+      "place_upper": 2.6
+    }
+  ],
+  "horse_count": 13,
+  "status": "available",
+  "note": "SportsNavi intermediate odds (not JRA final). Source timestamp may be old.",
+  "date": "2026-11-29",
+  "race_start_at": "2026-11-29T15:00:00+09:00"
+}

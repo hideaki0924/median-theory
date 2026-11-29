@@ -1,0 +1,99 @@
+{
+  "schema": "NETKEIBA_LIVE_ODDS_V1",
+  "race_id": "202608050811",
+  "source": "sports_yahoo_co_jp",
+  "source_url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608050811",
+  "fetched_at": "2026-11-29T14:37:31+09:00",
+  "official_datetime": "2026-11-29 14:36:00",
+  "odds": [
+    {
+      "horse_number": 1,
+      "horse_name": "エコロアゼル",
+      "win_odds": 11.8,
+      "place_lower": 3.4,
+      "place_upper": 4.8
+    },
+    {
+      "horse_number": 2,
+      "horse_name": "ヒルノドゴール",
+      "win_odds": 13.0,
+      "place_lower": 2.6,
+      "place_upper": 3.6
+    },
+    {
+      "horse_number": 3,
+      "horse_name": "ノーブルロジャー",
+      "win_odds": 5.5,
+      "place_lower": 1.6,
+      "place_upper": 2.2
+    },
+    {
+      "horse_number": 4,
+      "horse_name": "ハワイアンタイム",
+      "win_odds": 8.5,
+      "place_lower": 2.8,
+      "place_upper": 3.8
+    },
+    {
+      "horse_number": 5,
+      "horse_name": "メイクアリープ",
+      "win_odds": 31.7,
+      "place_lower": 4.9,
+      "place_upper": 7.0
+    },
+    {
+      "horse_number": 6,
+      "horse_name": "スリールミニョン",
+      "win_odds": 11.6,
+      "place_lower": 2.6,
+      "place_upper": 3.6
+    },
+    {
+      "horse_number": 7,
+      "horse_name": "アスクアイルビゼア",
+      "win_odds": 7.8,
+      "place_lower": 2.7,
+      "place_upper": 3.7
+    },
+    {
+      "horse_number": 8,
+      "horse_name": "レアンダー",
+      "win_odds": 64.1,
+      "place_lower": 12.0,
+      "place_upper": 17.1
+    },
+    {
+      "horse_number": 9,
+      "horse_name": "シゲルショウグン",
+      "win_odds": 20.8,
+      "place_lower": 5.4,
+      "place_upper": 7.7
+    },
+    {
+      "horse_number": 10,
+      "horse_name": "ルークススペイ",
+      "win_odds": 4.5,
+      "place_lower": 1.5,
+      "place_upper": 1.8
+    },
+    {
+      "horse_number": 11,
+      "horse_name": "ニシキギミッチー",
+      "win_odds": 4.3,
+      "place_lower": 1.5,
+      "place_upper": 2.0
+    },
+    {
+      "horse_number": 12,
+      "horse_name": "スリーピース",
+      "win_odds": 33.2,
+      "place_lower": 5.9,
+      "place_upper": 8.4
+    }
+  ],
+  "horse_count": 12,
+  "status": "available",
+  "note": "SportsNavi intermediate odds (not JRA final). Source timestamp may be old.",
+  "date": "2026-11-29",
+  "race_start_at": "2026-11-29T15:15:00+09:00"
+}
