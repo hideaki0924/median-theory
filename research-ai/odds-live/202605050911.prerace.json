@@ -1,0 +1,127 @@
+{
+  "schema": "NETKEIBA_LIVE_ODDS_V1",
+  "race_id": "202605050911",
+  "source": "sports_yahoo_co_jp",
+  "source_url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605050911",
+  "fetched_at": "2026-11-30T15:10:29+09:00",
+  "official_datetime": "2026-11-30 15:09:00",
+  "odds": [
+    {
+      "horse_number": 1,
+      "horse_name": "ヴァンドーム",
+      "win_odds": 6.8,
+      "place_lower": 2.0,
+      "place_upper": 2.9
+    },
+    {
+      "horse_number": 2,
+      "horse_name": "エブリーポッシブル",
+      "win_odds": 27.7,
+      "place_lower": 6.4,
+      "place_upper": 9.8
+    },
+    {
+      "horse_number": 3,
+      "horse_name": "オンザムービー",
+      "win_odds": 2.6,
+      "place_lower": 1.3,
+      "place_upper": 1.6
+    },
+    {
+      "horse_number": 4,
+      "horse_name": "ザーフィル",
+      "win_odds": 5.0,
+      "place_lower": 1.8,
+      "place_upper": 2.4
+    },
+    {
+      "horse_number": 5,
+      "horse_name": "ジュワネング",
+      "win_odds": 36.3,
+      "place_lower": 7.1,
+      "place_upper": 10.9
+    },
+    {
+      "horse_number": 6,
+      "horse_name": "シャパリュ",
+      "win_odds": 146.1,
+      "place_lower": 22.0,
+      "place_upper": 33.8
+    },
+    {
+      "horse_number": 7,
+      "horse_name": "ジェイエルマスター",
+      "win_odds": 12.7,
+      "place_lower": 2.7,
+      "place_upper": 4.0
+    },
+    {
+      "horse_number": 8,
+      "horse_name": "ヘリオトロープ",
+      "win_odds": 9.2,
+      "place_lower": 2.5,
+      "place_upper": 3.6
+    },
+    {
+      "horse_number": 9,
+      "horse_name": "コスモストーム",
+      "win_odds": 34.7,
+      "place_lower": 5.1,
+      "place_upper": 7.8
+    },
+    {
+      "horse_number": 10,
+      "horse_name": "オクトーバーナイン",
+      "win_odds": 46.3,
+      "place_lower": 6.9,
+      "place_upper": 10.6
+    },
+    {
+      "horse_number": 11,
+      "horse_name": "ザックザク",
+      "win_odds": 63.0,
+      "place_lower": 6.3,
+      "place_upper": 9.6
+    },
+    {
+      "horse_number": 12,
+      "horse_name": "スマートスピア",
+      "win_odds": 11.0,
+      "place_lower": 2.9,
+      "place_upper": 4.2
+    },
+    {
+      "horse_number": 13,
+      "horse_name": "エイブラムス",
+      "win_odds": 40.0,
+      "place_lower": 5.3,
+      "place_upper": 8.0
+    },
+    {
+      "horse_number": 14,
+      "horse_name": "リバートゥルー",
+      "win_odds": 51.3,
+      "place_lower": 6.5,
+      "place_upper": 9.9
+    },
+    {
+      "horse_number": 15,
+      "horse_name": "タイセイレスポンス",
+      "win_odds": 81.9,
+      "place_lower": 12.4,
+      "place_upper": 19.0
+    },
+    {
+      "horse_number": 16,
+      "horse_name": "ジューンエオス",
+      "win_odds": 18.5,
+      "place_lower": 3.2,
+      "place_upper": 4.7
+    }
+  ],
+  "horse_count": 16,
+  "status": "available",
+  "note": "SportsNavi intermediate odds (not JRA final). Source timestamp may be old.",
+  "date": "2026-11-30",
+  "race_start_at": "2026-11-30T15:25:00+09:00"
+}
